@@ -1,0 +1,30 @@
+/* Custom scrollbar specifically for the filter container - Hidden for clean UI */
+.mymediator__filterContainer,
+.mymediator__filterContainer * {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+.mymediator__filterContainer::-webkit-scrollbar,
+.mymediator__filterContainer *::-webkit-scrollbar {
+  display: none !important;
+  width: 0px !important;
+  height: 0px !important;
+}
+
+.mymediator__filterContainer::-webkit-scrollbar-track,
+.mymediator__filterContainer *::-webkit-scrollbar-track {
+  display: none !important;
+  background: transparent !important;
+}
+
+.mymediator__filterContainer::-webkit-scrollbar-thumb,
+.mymediator__filterContainer *::-webkit-scrollbar-thumb {
+  display: none !important;
+  background: transparent !important;
+}
+
+.mymediator__filterContainer::-webkit-scrollbar-button,
+.mymediator__filterContainer *::-webkit-scrollbar-button {
+  display: none !important;
+}
