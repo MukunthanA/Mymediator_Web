@@ -1,0 +1,399 @@
+/* App Download Section */
+.app-download-section {
+  background-color: #fdf7f2;
+  max-width: 1190px;
+  margin: 40px auto;
+  padding: 35px 40px;
+  overflow: hidden;
+  position: relative;
+  border: 0.98px solid rgba(187, 187, 187, 1);
+  border-radius: 16px;
+}
+
+.app-download-container {
+  width: 100%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  align-items: center;
+  gap: 0;
+  position: relative;
+  min-height: 220px;
+}
+
+.app-content {
+  padding-right: 20px;
+  max-width: 600px;
+}
+
+.app-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #002f34;
+  margin-bottom: 24px;
+}
+
+.app-features {
+  margin-bottom: 24px;
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.check-icon {
+  color: #000000;
+  font-size: 20px !important;
+}
+
+.feature-item span {
+  font-size: 15px;
+  color: #002f34;
+  line-height: 1.4;
+}
+
+.app-store-buttons {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.store-link img {
+  height: 70px;
+  width: auto;
+  transition: transform 0.2s ease;
+}
+
+.store-link:hover img {
+  transform: scale(1.05);
+}
+
+.download-count {
+  display: flex;
+  align-items: center;
+}
+
+.download-badge {
+  background-color: #ffffff;
+  color: #002f34;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.app-image {
+  position: absolute;
+  right: 40px;
+  top: -10px;
+  transform: rotate(26deg);
+  width: 235px;
+  height: 400px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  background-image: url("../images/common/phonemodel.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  border-radius: 25px;
+}
+
+.app-image img {
+  width: 220px;
+  height: auto;
+  object-fit: cover;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.1));
+}
+
+/* Responsive Design for App Section */
+@media (max-width: 1200px) {
+  .app-download-section {
+    margin: 30px 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-download-section {
+    padding: 30px 20px;
+  }
+
+  .app-download-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    min-height: auto;
+  }
+
+  .app-content {
+    padding-right: 0;
+    max-width: 100%;
+  }
+
+  .app-features {
+    display: inline-block;
+    text-align: left;
+  }
+
+  .app-store-buttons {
+    justify-content: center;
+  }
+
+  .download-count {
+    justify-content: center;
+  }
+
+  .app-image {
+    position: relative;
+    right: 10px;
+    top: 50px;
+    transform: rotate(36deg);
+    width: 220px;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  .app-image img {
+    width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-download-section {
+    padding: 25px 15px;
+    margin: 20px 15px;
+  }
+
+  .app-title {
+    font-size: 24px;
+  }
+
+  .feature-item span {
+    font-size: 14px;
+  }
+
+  .app-store-buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .store-link img {
+    height: 32px;
+  }
+
+  .app-image {
+    width: 160px;
+    height: auto;
+    top: 10px;
+  }
+
+  .app-image img {
+    width: 150px;
+    height: 323px;
+  }
+}
+
+/* Existing Footer Styles */
+
+.footer-container {
+  background-color: #00507c;
+  background: linear-gradient(
+    180.97deg,
+    #095387 0.83%,
+    #035182 35.25%,
+    #0e6595 79.01%,
+    #1983ba 99.17%
+  );
+  color: #ffffff;
+  padding: 60px 20px;
+  width: 100%;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+/* Brand Section */
+.footer-brand {
+  max-width: 300px;
+}
+
+.footer-logo {
+  width: 180px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.footer-description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ffffff;
+  margin-bottom: 24px;
+}
+
+.app-stores {
+  display: flex;
+  gap: 12px;
+}
+
+.store-button {
+  display: inline-block;
+}
+
+.store-img {
+  height: 40px;
+  width: auto;
+}
+
+/* Section Styles */
+.footer-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-heading {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  position: relative;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 16px;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #23e5db;
+}
+
+/* Contact Section */
+.footer-contact {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-contact li {
+  margin-bottom: 16px;
+}
+
+.contact-link {
+  color: #ffffff;
+  text-decoration: none;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.contact-link:hover {
+  color: #23e5db;
+}
+
+.contact-icon {
+  font-size: 20px !important;
+  flex-shrink: 0;
+}
+
+.contact-icon.custom-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.address {
+  line-height: 1.6;
+}
+
+.address span {
+  display: block;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 20px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .app-stores {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-container {
+    padding: 40px 20px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .footer-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-contact li a {
+    text-align: left;
+  }
+
+  .footer-section {
+    text-align: left;
+  }
+
+  .contact-link {
+    justify-content: center;
+  }
+
+  .address {
+    text-align: center;
+  }
+  .address span {
+    text-align: left;
+  }
+  .app-stores {
+    justify-content: flex-start;
+  }
+  .footer-description {
+    text-align: left;
+  }
+}
+
+/* Font Awesome Icons */
+.fas,
+.far {
+  width: 20px;
+  text-align: center;
+}
